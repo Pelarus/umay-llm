@@ -15,6 +15,8 @@ tags:
 
 UMAY, doğal Türkçe sohbet için **sıfırdan** eğitilen küçük bir dil modelidir. Önceden eğitilmiş yabancı ağırlıklar veya başka bir modelin sözlüğü kullanılmadı. Mimari, 29.584 parçalı BPE sözlüğü ve eğitim döngüsü bu proje için yazıldı.
 
+Mimariyi, sözlük eğitimini, veri hattını ve eğitim kodunu **Astra 6.3** modeli yazdı. Bu ağırlıklar o eğitim kodunun Colab üzerinde çalıştırılmasıyla elde edildi.
+
 Kod ve eğitim süreci: **https://github.com/Pelarus/umay-llm**
 
 *English summary at the end.*
@@ -85,4 +87,4 @@ Ayrıntılı kaynak kartları ve lisans metinleri GitHub deposunda (`runs/milyar
 
 ## English summary
 
-**UMAY 100M** is a ~100M-parameter decoder-only Transformer for Turkish, trained **from scratch** with no pretrained weights and a custom 29,584-token Turkish BPE tokenizer. This checkpoint is from step 62,500 (960M tokens) of a 1B-token first epoch on a single Colab L4 GPU. Its mixed validation loss is 3.196 nats/token. It is a base model without instruction tuning and is prone to factual errors and repetition. Usage: `python uret.py "your question"`; see the code at https://github.com/Pelarus/umay-llm.
+**UMAY 100M** is a ~100M-parameter decoder-only Transformer for Turkish, trained **from scratch** with no pretrained weights and a custom 29,584-token Turkish BPE tokenizer. The architecture, tokenizer training, data pipeline and training code were written by the **Astra 6.3** model; these weights come from running that code. This checkpoint is from step 62,500 (960M tokens) of a 1B-token first epoch on a single Colab L4 GPU. Its mixed validation loss is 3.196 nats/token. It is a base model without instruction tuning and is prone to factual errors and repetition. Usage: `python uret.py "your question"`; see the code at https://github.com/Pelarus/umay-llm.

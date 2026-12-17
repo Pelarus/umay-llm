@@ -9,6 +9,20 @@
 
 *Türkçe açıklama aşağıda: [Türkçe](#türkçe).*
 
+> **Built with Astra 6.3.** The newly released Astra 6.3 model wrote the model architecture, tokenizer training, data pipeline, training loop and evaluation code in this repository. The published weights come from running that training code on a single Colab GPU. See [Development](#development).
+
+## Built with Astra 6.3
+
+| Part | Written by Astra 6.3 |
+|---|---|
+| Architecture | `runs/milyar/model.py`: 100M decoder-only Transformer |
+| Tokenizer | 29,584-token Turkish BPE, trained from scratch |
+| Data pipeline | 1B-token corpus building, deduplication, attribution cards (`runs/milyar/`) |
+| Training | `runs/milyar/umay.py`: AdamW, AMP, checkpointing, early stopping, Colab notebook |
+| Evaluation | bits/char, knowledge and grammar tests, memorization analysis (`runs/olcut/`, `runs/analiz/`) |
+
+The human maintainer runs the experiments and reviews the results. Claude Code handles tracking and testing.
+
 ## Why
 
 Turkish is agglutinative: one word can carry what English expresses in a full phrase (*üniversiteye* = "to the university"). Multilingual tokenizers split such words into many pieces. On the same held-out Turkish text, the GPT-4o tokenizer needs **35% more tokens** and Llama 3 **33% more** than UMAY's tokenizer, even though UMAY's vocabulary is 7× smaller than GPT-4o's ([comparison](runs/olcut/SOZLUK_KARSILASTIRMA.md)). Fewer tokens mean cheaper training, longer effective context and smaller embedding tables. UMAY explores how far a small, Turkish-first model trained on modest hardware (a single Colab GPU) can go, and publishes every step openly.
@@ -94,7 +108,7 @@ UMAY is a small base model without instruction tuning. It makes factual errors a
 
 ## Development
 
-UMAY is a solo open-source project. Development is AI-assisted: OpenAI Codex agents handle implementation, and Claude Code handles tracking and testing. Every experiment is reported with its measurement conditions.
+UMAY is a solo open-source project and an end-to-end example of AI-built ML research. The **Astra 6.3** model wrote the code (see [Built with Astra 6.3](#built-with-astra-63) above). The maintainer runs the training jobs, chooses data sources and decides on experiments. Claude Code tracks progress and runs tests and evaluations. Every experiment is reported with its measurement conditions.
 
 ## License
 
@@ -104,7 +118,7 @@ Code: [MIT](LICENSE). Model weights: Apache-2.0. Data sources keep their own lic
 
 ## Türkçe
 
-**UMAY**, Türkçe için sıfırdan eğitilen, açık ve tekrarlanabilir küçük bir dil modelidir. Model mimarisi, Türkçe BPE sözlüğü, veri hazırlama hattı, eğitim döngüsü ve ölçüm araçlarının hepsi bu depoda yazıldı. Hazır yabancı model ağırlıkları veya başka bir modelin sözlüğü kullanılmadı.
+**UMAY**, Türkçe için sıfırdan eğitilen, açık ve tekrarlanabilir küçük bir dil modelidir. Model mimarisini, sözlük eğitimini, veri hattını, eğitim ve ölçüm kodunu yeni çıkan **Astra 6.3** modeli yazdı. Yayınlanan ağırlıklar bu eğitim kodunun tek bir Colab GPU'sunda çalıştırılmasıyla elde edildi. Deneyleri yürütmek ve sonuçları değerlendirmek proje sahibinde, takip ve testler Claude Code'da. Model mimarisi, Türkçe BPE sözlüğü, veri hazırlama hattı, eğitim döngüsü ve ölçüm araçlarının hepsi bu depoda yazıldı. Hazır yabancı model ağırlıkları veya başka bir modelin sözlüğü kullanılmadı.
 
 **Neden?** Türkçe eklemeli bir dildir. Çok dilli sözlükler Türkçe kelimeleri çok parçaya böler. Aynı Türkçe metin GPT-4o sözlüğüyle %35, Llama 3 sözlüğüyle %33 daha fazla token tutar. UMAY'ın sözlüğü ise GPT-4o'nunkinden 7 kat küçüktür.
 

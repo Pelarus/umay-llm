@@ -1,5 +1,7 @@
 # Değişiklik günlüğü / Changelog
 
+UMAY'ın kodunu Astra 6.3 modeli yazdı. Deneyleri proje sahibi yürütür, takip ve testleri Claude Code yapar.
+
 ## v0.6 · 100M · 1 milyar token (2026-12)
 
 - 1.000.000.000 tokenlik yeni derlem: web (FineWeb-2), Vikipedi, sohbet/talimat, roman, öykü, şiir, masal. YouTube kanal verisi çıkarıldı.
