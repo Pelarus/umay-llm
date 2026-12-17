@@ -1,0 +1,15 @@
+name: Öneri / Feature request
+description: Yeni özellik, deney veya değerlendirme önerisi
+labels: [enhancement]
+body:
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Öneri / Proposal
+    validations:
+      required: true
+  - type: textarea
+    id: olcum
+    attributes:
+      label: Nasıl ölçülür? / How would we measure it?
+      description: Hangi doğrulama kaybı, test veya örnek ile karşılaştırılacak

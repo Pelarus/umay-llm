@@ -1,94 +1,119 @@
-# UMAY · Sıfırdan eğitilen Türkçe dil modeli
+# UMAY · A Turkish language model trained from scratch
 
-UMAY, doğal Türkçe sohbet için sıfırdan eğitilen küçük bir dil modelidir. Hazır yabancı model ağırlıkları veya başka bir modelin sözlüğü kullanılmadı. Model mimarisi, BPE sözlüğü (tokenizer), veri hazırlama hattı, eğitim döngüsü ve ölçüm araçları bu depoda yazıldı.
+[![test](https://github.com/Pelarus/umay-llm/actions/workflows/test.yml/badge.svg)](https://github.com/Pelarus/umay-llm/actions/workflows/test.yml)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20weights-Pelarus%2Fumay--100m-yellow)](https://huggingface.co/Pelarus/umay-100m)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pelarus/umay-llm/blob/main/notebooks/UMAY_Dene.ipynb)
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
-*English summary below.*
+**UMAY** is an open, fully reproducible small language model for **Turkish**. Every part of it is built in this repository: the Transformer architecture, a Turkish BPE tokenizer, the data pipeline, the training loop and the evaluation suite. No pretrained foreign weights or borrowed vocabularies are used.
 
-## Güncel durum: UMAY 100M (V0.6)
+*Türkçe açıklama aşağıda: [Türkçe](#türkçe).*
+
+## Why
+
+Turkish is agglutinative: one word can carry what English expresses in a full phrase (*üniversiteye* = "to the university"). Multilingual tokenizers split such words into many pieces. On the same held-out Turkish text, the GPT-4o tokenizer needs **35% more tokens** and Llama 3 **33% more** than UMAY's tokenizer, even though UMAY's vocabulary is 7× smaller than GPT-4o's ([comparison](runs/olcut/SOZLUK_KARSILASTIRMA.md)). Fewer tokens mean cheaper training, longer effective context and smaller embedding tables. UMAY explores how far a small, Turkish-first model trained on modest hardware (a single Colab GPU) can go, and publishes every step openly.
+
+## Current model: UMAY 100M (v0.6)
 
 | | |
 |---|---|
-| Parametre | ~100M, decoder-only Transformer, giriş/çıkış gömmeleri ortak |
-| Mimari | 8 katman, 14 başlık, 896 gizli boyut, 3.264 FF, 1.024 bağlam |
-| Sözlük | UMAY BPE, 29.584 parça, Türkçe metinle sıfırdan eğitildi |
-| Eğitim verisi | 1.000.000.000 token: web, Vikipedi, sohbet/talimat, roman, öykü, şiir, masal |
-| Donanım | Google Colab, NVIDIA L4, ~7 saat / tur (~40 bin token/sn) |
-| İlk tur sonucu | 65.105 adım, karma doğrulama kaybı **3,185**, eğitim ile doğrulama arasında ezber açığı yok |
+| Parameters | 100M, decoder-only Transformer, tied input/output embeddings |
+| Architecture | 8 layers, 14 heads, d_model 896, FFN 3,264, GELU, pre-LayerNorm, context 1,024 |
+| Tokenizer | UMAY byte-level BPE, 29,584 tokens, trained from scratch on Turkish |
+| Training data | 1,000,000,000 tokens: web (FineWeb-2), Wikipedia, chat/instructions, novels, stories, poetry, fairy tales |
+| Compute | One NVIDIA L4 on Google Colab, ~7 h per epoch (~40k tokens/s) |
+| First epoch | 65,105 steps, mixed validation loss **3.185**, no train/validation gap |
 
-**Ağırlıklar:** [huggingface.co/Pelarus/umay-100m](https://huggingface.co/Pelarus/umay-100m) (62.500. adım, Apache-2.0, safetensors)
-
-Ayrıntılı sonuçlar: [`runs/milyar/SONUCLAR.md`](runs/milyar/SONUCLAR.md). Sürümler arası ölçütler: [`runs/olcut/ILERLEME.md`](runs/olcut/ILERLEME.md).
-
-### Gelişim
-
-| Sürüm | Model | Görülen token | Not |
-|---|---|---:|---|
-| V0.1–V0.3 | 10M, 8.192 BPE, 256 bağlam | 6M → 41M | İlk sözlük ve eğitim döngüsü (kök klasör) |
-| V0.4 | 10M | 626M | Genişletilmiş derlem, dil bilgisi testinde %90 |
-| V0.5 | 100M, 29.584 BPE, 1.024 bağlam | 168M | Yeni sözlük ve büyük model, dil bilgisi testinde %95 |
-| V0.6 | 100M | 1B | 1 milyar tokenlik derlem, sıfırdan tam tur |
-
-## Depo yapısı
-
-```
-umay.py, model.py, notebooks/   V0.3 (10M) eğiticisi ve Colab defterleri
-runs/milyar/                    Güncel 100M modeli: eğitim (umay.py), mimari (model.py), testler,
-                                Colab defteri, veri hazırlama betikleri, sohbet arayüzü
-runs/milyar/veri/               tokenizer.json, veri paketi özetleri (meta.json), kaynak atıfları
-runs/olcut/                     Sürümler arası ölçüm: bit/karakter, bilgi ve dil bilgisi testleri, sohbet
-runs/analiz/                    Eğitim/doğrulama eğrileri, ezber ve tekrar analizi
-runs/hf/                        Hugging Face paketi: dönüştürme, yükleme, uret.py
-runs/v04, v05, v06/             Önceki aşamaların kodu ve sonuç notları
-docs/                           V0.3 kullanım kılavuzu
-```
-
-Model ağırlıkları Hugging Face'te. Eğitim kayıtları (`*.pt`) ve tokenlaştırılmış derlem (`*.bin`) boyut ve kaynak lisansları nedeniyle depoda yok.
-
-## Hızlı başlangıç (100M)
-
-Python 3.11 veya 3.12:
+**Try it:** [Colab notebook](https://colab.research.google.com/github/Pelarus/umay-llm/blob/main/notebooks/UMAY_Dene.ipynb) (no setup needed) · **Weights:** [huggingface.co/Pelarus/umay-100m](https://huggingface.co/Pelarus/umay-100m) (Apache-2.0, safetensors)
 
 ```sh
-python -m venv .venv
-.venv\Scripts\Activate.ps1          # Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt     # CUDA için uyumlu torch sürümünü seç
-cd runs/milyar
-# Aşağıdaki komutlar tokenlaştırılmış veri paketini (veri/*.bin) gerektirir
-python test_umay.py                 # veri karıştırma ve eğitim turu testleri
-python umay.py check                # veri paketi ve kayıt denetimi
-python umay.py smoke --device cpu   # geçici dizinde tek eğitim adımı
-python umay.py train --target 65105 --device cuda
-python umay.py generate --prompt "Bugün okul nasıl geçti?"
+pip install torch tokenizers safetensors huggingface_hub
+hf download Pelarus/umay-100m --local-dir umay-100m
+cd umay-100m
+python uret.py "Türkiye'nin başkenti neresidir?"     # → UMAY: Ankara
 ```
 
-Colab için [`runs/milyar/EGITIM.md`](runs/milyar/EGITIM.md) dosyasına bak.
+### Progress across versions
 
-## Veri ve atıf
+| Version | Model | Tokens seen | Bits/char ↓ | Grammar test ↑ | Knowledge test ↑ |
+|---|---|---:|---:|---:|---:|
+| v0.1 | 10M, 8,192 BPE, ctx 256 | 6M | 2.378 | 50% | 14% |
+| v0.3 | 10M | 41M | 1.710 | 70% | 50% |
+| v0.4 | 10M | 626M | 1.407 | 90% | 41% |
+| v0.5 | 100M, 29,584 BPE, ctx 1,024 | 168M | 1.239 | 95% | 55% |
+| v0.6 | 100M | 1B | evaluation in progress | | |
 
-Derlem açık lisanslı Türkçe kaynaklardan yerel olarak hazırlandı: Türkçe Vikipedi (CC BY-SA 3.0), FineWeb-2 Türkçe, Marul-SFT-TR (Ahmet Karakuş, Marul AI), SoAp9035/everyday-conversations-tur, cisimcik/turkish-chat-max-25k, malhajar/OpenOrca-tr, umarigan/tinystories_tr, ezfiez/turkish_novel, denyser/Turkish_Books, beratcmn/turkish-poems-cleaned, umutphp/masallar, ceyyyh/turkce_masallar_extended ve CC BY 4.0 lisanslı üç DergiPark makalesi. Kaynak kartları, sürümler ve lisans metinleri [`runs/milyar/veri/atif/`](runs/milyar/veri/atif/) klasöründe, derlem ayrıntıları [`runs/milyar/README.md`](runs/milyar/README.md) dosyasında.
+Bits per character is tokenizer-independent and measured on held-out text that no model saw in training. The grammar test uses 20 Turkish minimal pairs (chance 50%). The knowledge test has 22 four-way questions (chance 25%). Details: [`runs/olcut/ILERLEME.md`](runs/olcut/ILERLEME.md). v0.6 training curves and per-domain losses: [`runs/milyar/SONUCLAR.md`](runs/milyar/SONUCLAR.md).
 
-Sohbet verisinde sentetik ve çeviri metinler var. Kişisel veri filtreleri sınırlıdır. Model ürettiği içerikte olgusal hata yapabilir.
+## Repository layout
 
-## Sonraki adımlar
+```
+runs/milyar/        Current 100M model: trainer (umay.py), architecture (model.py), Colab notebook,
+                    data pipeline scripts, desktop chat UI (sohbet_100m.py)
+runs/milyar/veri/   tokenizer.json, data package manifest (meta.json), source cards and licenses (atif/)
+runs/olcut/         Cross-version evaluation: bits/char, knowledge, grammar, chat, tokenizer comparison
+runs/analiz/        Training/validation curves, memorization and repetition analysis
+runs/hf/            Hugging Face package (uret.py), conversion and upload scripts, Gradio demo app
+runs/v04, v05, v06  Earlier stages with their code and result notes
+umay.py, model.py   v0.3 (10M) trainer; notebooks/ holds the Colab notebooks
+tests/              Data-free tests run in CI on every push
+```
 
-- 2–4 tura devam etmek ve son tura öğrenme oranı soğutması eklemek
-- Tekrar cezası ve örnekleme ayarları, ardından asistan yanıtlarına odaklı ince ayar (SFT)
-- Niş uygulamalar: lise/YKS düzeyinde Türk tarihi, Göktürkçe→Türkçe çeviri yardımcısı
+Training checkpoints (`*.pt`) and the tokenized corpus (`*.bin`) are not in the repository because of their size and the licenses of the data sources. The corpus is rebuilt locally with the scripts in `runs/milyar/`.
 
-## Lisans
+## Training
 
-Kod [MIT](LICENSE) lisanslıdır. Veri kaynakları kendi lisanslarına tabidir.
+```sh
+pip install -r requirements.txt
+cd runs/milyar
+python umay.py check                              # verify data package and checkpoint (needs veri/*.bin)
+python umay.py smoke --device cpu                 # one training step in a temp dir
+python umay.py train --target 65105 --device cuda # one full epoch
+```
+
+On Colab, see [`runs/milyar/EGITIM.md`](runs/milyar/EGITIM.md). Training uses AdamW, fp16 AMP, gradient clipping, an inverse-square-root LR schedule, validation every 500 steps and early stopping on a mixed validation score.
+
+## Roadmap
+
+- [ ] Publish the final epoch-1 checkpoint and evaluate it against v0.5 ([#1](https://github.com/Pelarus/umay-llm/issues/1))
+- [ ] Repetition penalty and sampling study ([#2](https://github.com/Pelarus/umay-llm/issues/2))
+- [ ] Supervised fine-tuning for assistant replies ([#3](https://github.com/Pelarus/umay-llm/issues/3))
+- [ ] Larger Turkish knowledge and grammar benchmarks ([#4](https://github.com/Pelarus/umay-llm/issues/4))
+- [ ] Continue pre-training for 2–4 epochs with LR cooldown ([#5](https://github.com/Pelarus/umay-llm/issues/5))
+- [ ] Niche tools: high-school Turkish history tutor, Old Turkic transliteration helper
+
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) and the [changelog](CHANGELOG.md).
+
+## Data and attribution
+
+Training data comes from openly licensed Turkish sources: Turkish Wikipedia (CC BY-SA 3.0), FineWeb-2 Turkish, Marul-SFT-TR (Ahmet Karakuş, Marul AI), SoAp9035/everyday-conversations-tur, cisimcik/turkish-chat-max-25k, malhajar/OpenOrca-tr, umarigan/tinystories_tr, ezfiez/turkish_novel, denyser/Turkish_Books, beratcmn/turkish-poems-cleaned, umutphp/masallar, ceyyyh/turkce_masallar_extended and three DergiPark articles (CC BY 4.0). Source cards, revisions and license texts are in [`runs/milyar/veri/atif/`](runs/milyar/veri/atif/). The data pipeline is described in [`runs/milyar/README.md`](runs/milyar/README.md).
+
+## Limitations
+
+UMAY is a small base model without instruction tuning. It makes factual errors and can fall into repetition loops. Part of the chat and story data is translated or synthetic. Personal-data and content filters are limited, so outputs may be biased or inappropriate.
+
+## Development
+
+UMAY is a solo open-source project. Development is AI-assisted: OpenAI Codex agents handle implementation, and Claude Code handles tracking and testing. Every experiment is reported with its measurement conditions.
+
+## License
+
+Code: [MIT](LICENSE). Model weights: Apache-2.0. Data sources keep their own licenses.
 
 ---
 
-## English summary
+## Türkçe
 
-**UMAY** is a small Turkish language model trained **from scratch** for natural Turkish conversation. It uses no pretrained foreign weights or borrowed vocabularies. The architecture, the BPE tokenizer, the data pipeline, the training loop and the evaluation suite were all written in this repository.
+**UMAY**, Türkçe için sıfırdan eğitilen, açık ve tekrarlanabilir küçük bir dil modelidir. Model mimarisi, Türkçe BPE sözlüğü, veri hazırlama hattı, eğitim döngüsü ve ölçüm araçlarının hepsi bu depoda yazıldı. Hazır yabancı model ağırlıkları veya başka bir modelin sözlüğü kullanılmadı.
 
-- **Current model (V0.6):** a ~100M-parameter decoder-only Transformer (8 layers, 14 heads, d=896, 1,024 context) with a custom 29,584-token Turkish BPE vocabulary.
-- **Data:** 1B tokens of openly licensed Turkish text: web (FineWeb-2), Wikipedia, chat and instruction data, novels, stories, poetry and fairy tales. Source cards and licenses are in `runs/milyar/veri/atif/`.
-- **First epoch:** 65,105 steps on a single Colab L4 GPU (~7 h). The mixed validation loss is 3.185, and the train/validation gap shows no memorization.
-- **Evaluation:** tokenizer-independent bits-per-character, a multiple-choice knowledge test, Turkish grammar minimal pairs, chat topic accuracy and n-gram repetition (`runs/olcut/`).
-- **Roadmap:** more epochs with LR cooldown, repetition penalty, supervised fine-tuning for assistant replies, and Turkish-specific niche tools (history tutoring, Old Turkic transliteration helper).
+**Neden?** Türkçe eklemeli bir dildir. Çok dilli sözlükler Türkçe kelimeleri çok parçaya böler. Aynı Türkçe metin GPT-4o sözlüğüyle %35, Llama 3 sözlüğüyle %33 daha fazla token tutar. UMAY'ın sözlüğü ise GPT-4o'nunkinden 7 kat küçüktür.
 
-Weights are on Hugging Face: https://huggingface.co/Pelarus/umay-100m (Apache-2.0). The tokenized corpus is not included because of its size and the licenses of the data sources. Code is MIT-licensed.
+**Güncel model (v0.6):** 100M parametre, 8 katman, 14 başlık, 896 gizli boyut, 1.024 bağlam ve 29.584 parçalı UMAY BPE sözlüğü. 1 milyar token ile Colab NVIDIA L4 üzerinde yaklaşık 7 saatte tam tur eğitildi. Karma doğrulama kaybı 3,185, ezber açığı yok.
+
+**Dene:** [Colab defteri](https://colab.research.google.com/github/Pelarus/umay-llm/blob/main/notebooks/UMAY_Dene.ipynb) · **Ağırlıklar:** [Pelarus/umay-100m](https://huggingface.co/Pelarus/umay-100m)
+
+- Sonuçlar: [`runs/milyar/SONUCLAR.md`](runs/milyar/SONUCLAR.md) · ölçütler: [`runs/olcut/ILERLEME.md`](runs/olcut/ILERLEME.md)
+- Colab ile eğitim: [`runs/milyar/EGITIM.md`](runs/milyar/EGITIM.md) · V0.3 kılavuzu: [`docs/V03_KULLANIM.md`](docs/V03_KULLANIM.md)
+- Katkı: [CONTRIBUTING.md](CONTRIBUTING.md) · değişiklikler: [CHANGELOG.md](CHANGELOG.md)
+
+Model küçük bir ön eğitim modelidir, talimat ince ayarı yapılmadı. Olgusal hata yapabilir ve tekrara düşebilir. Kod MIT, ağırlıklar Apache-2.0 lisanslıdır. Veri kaynakları kendi lisanslarına tabidir.

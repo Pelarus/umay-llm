@@ -58,3 +58,4 @@ __pycache__/
 /runs/**/__pycache__/
 /runs/**/*.url.txt
 *.safetensors
+!/runs/hf/space/requirements.txt

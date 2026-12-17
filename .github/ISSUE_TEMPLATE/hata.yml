@@ -1,0 +1,23 @@
+name: Hata bildirimi / Bug report
+description: Kod, eğitim veya üretimde beklenmeyen bir davranış
+labels: [bug]
+body:
+  - type: textarea
+    id: ne
+    attributes:
+      label: Ne oldu? / What happened?
+      description: Çalıştırdığın komut, beklenen ve gerçekleşen sonuç
+    validations:
+      required: true
+  - type: textarea
+    id: ortam
+    attributes:
+      label: Ortam / Environment
+      description: İşletim sistemi, Python, torch sürümü, CPU/GPU, kullanılan kayıt (adım)
+    validations:
+      required: true
+  - type: textarea
+    id: kayit
+    attributes:
+      label: Hata çıktısı / Log
+      render: shell
