@@ -15,6 +15,8 @@ UMAY, doğal Türkçe sohbet için sıfırdan eğitilen küçük bir dil modelid
 | Donanım | Google Colab, NVIDIA L4, ~7 saat / tur (~40 bin token/sn) |
 | İlk tur sonucu | 65.105 adım, karma doğrulama kaybı **3,185**, eğitim ile doğrulama arasında ezber açığı yok |
 
+**Ağırlıklar:** [huggingface.co/Pelarus/umay-100m](https://huggingface.co/Pelarus/umay-100m) (62.500. adım, Apache-2.0, safetensors)
+
 Ayrıntılı sonuçlar: [`runs/milyar/SONUCLAR.md`](runs/milyar/SONUCLAR.md). Sürümler arası ölçütler: [`runs/olcut/ILERLEME.md`](runs/olcut/ILERLEME.md).
 
 ### Gelişim
@@ -35,11 +37,12 @@ runs/milyar/                    Güncel 100M modeli: eğitim (umay.py), mimari (
 runs/milyar/veri/               tokenizer.json, veri paketi özetleri (meta.json), kaynak atıfları
 runs/olcut/                     Sürümler arası ölçüm: bit/karakter, bilgi ve dil bilgisi testleri, sohbet
 runs/analiz/                    Eğitim/doğrulama eğrileri, ezber ve tekrar analizi
+runs/hf/                        Hugging Face paketi: dönüştürme, yükleme, uret.py
 runs/v04, v05, v06/             Önceki aşamaların kodu ve sonuç notları
 docs/                           V0.3 kullanım kılavuzu
 ```
 
-Model ağırlıkları (`*.pt`) ve tokenlaştırılmış derlem (`*.bin`) boyut ve kaynak lisansları nedeniyle depoda yok.
+Model ağırlıkları Hugging Face'te. Eğitim kayıtları (`*.pt`) ve tokenlaştırılmış derlem (`*.bin`) boyut ve kaynak lisansları nedeniyle depoda yok.
 
 ## Hızlı başlangıç (100M)
 
@@ -88,4 +91,4 @@ Kod [MIT](LICENSE) lisanslıdır. Veri kaynakları kendi lisanslarına tabidir.
 - **Evaluation:** tokenizer-independent bits-per-character, a multiple-choice knowledge test, Turkish grammar minimal pairs, chat topic accuracy and n-gram repetition (`runs/olcut/`).
 - **Roadmap:** more epochs with LR cooldown, repetition penalty, supervised fine-tuning for assistant replies, and Turkish-specific niche tools (history tutoring, Old Turkic transliteration helper).
 
-Weights and the tokenized corpus are not included because of their size and the licenses of the data sources. Code is MIT-licensed.
+Weights are on Hugging Face: https://huggingface.co/Pelarus/umay-100m (Apache-2.0). The tokenized corpus is not included because of its size and the licenses of the data sources. Code is MIT-licensed.

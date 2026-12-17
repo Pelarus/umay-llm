@@ -57,3 +57,4 @@ __pycache__/
 /runs/**/kayit/
 /runs/**/__pycache__/
 /runs/**/*.url.txt
+*.safetensors
