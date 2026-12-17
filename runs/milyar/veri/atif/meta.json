@@ -1,0 +1,108 @@
+{
+ "imza": "8e9d604ddd52828f116afd6c98cba967ba4f34b201dc765e2f6159c0fc3d542f",
+ "kaynaklar": [
+  {
+   "key": "ek0",
+   "tur": "metin",
+   "repo": "wikimedia/wikisource",
+   "revision": "f31a033f5f3d2107b3e864e578710df104a00baa",
+   "files": [
+    "20231201.tr/train-00000-of-00001.parquet"
+   ],
+   "lisans": "CC BY-SA 3.0 / GFDL",
+   "counts": {
+    "train": 6524,
+    "filtre": 447,
+    "kisisel": 168,
+    "val": 78,
+    "tekrar": 3
+   },
+   "tokens": {
+    "train": 10405576,
+    "val": 113541
+   }
+  },
+  {
+   "key": "ek1",
+   "tur": "metin",
+   "repo": "HuggingFaceFW/fineweb-2",
+   "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+   "files": [
+    "data/tur_Latn/train/000_00000.parquet"
+   ],
+   "lisans": "ODC-By 1.0",
+   "counts": {
+    "train": 228579,
+    "filtre": 17253,
+    "kisisel": 1324,
+    "val": 2333
+   },
+   "tokens": {
+    "train": 190270609,
+    "val": 1833313
+   }
+  },
+  {
+   "key": "ek2",
+   "tur": "sohbet",
+   "repo": "serhatkagans/turkish-chat-sft-v3",
+   "revision": "e53f32ef4b6fa8be987c2f5dc462a2466586112f",
+   "files": [
+    "data/train-00000-of-00001.parquet"
+   ],
+   "lisans": "Apache 2.0",
+   "counts": {
+    "train": 8999,
+    "filtre": 937,
+    "val": 84,
+    "kisisel": 2
+   },
+   "tokens": {
+    "train": 5369704,
+    "val": 46624
+   }
+  },
+  {
+   "key": "ek3",
+   "tur": "sohbet",
+   "repo": "Aykanugur157/tr-wiki-qa",
+   "revision": "24bf8d8c5551dc7ccfe729e0eaa815ce332d260e",
+   "files": [
+    "data/train.parquet"
+   ],
+   "lisans": "CC BY-SA 4.0",
+   "counts": {
+    "train": 205628,
+    "val": 2067,
+    "filtre": 20
+   },
+   "tokens": {
+    "train": 7229048,
+    "val": 72437
+   }
+  },
+  {
+   "key": "ek4",
+   "tur": "sohbet",
+   "repo": "malhajar/OpenOrca-tr",
+   "revision": "e15f1876b52e85b229a3fedcd2091ce1e26ca787",
+   "files": [
+    "data/train-00000-of-00018-78b414d81b28197c.parquet",
+    "data/train-00001-of-00018-112262e58a5afe22.parquet"
+   ],
+   "lisans": "MIT",
+   "counts": {
+    "train": 158153,
+    "tekrar": 1872,
+    "val": 1613,
+    "kisisel": 202,
+    "filtre": 69
+   },
+   "tokens": {
+    "train": 70003725,
+    "val": 730248
+   }
+  }
+ ],
+ "egitim_token": 283278662
+}

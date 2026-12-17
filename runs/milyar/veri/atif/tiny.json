@@ -1,0 +1,56 @@
+{
+  "repo": "umarigan/tinystories_tr",
+  "rev": "bd47d6da00f0900543f94e44cdee3557eb840c9a",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "28df5f900b358436f0267334b3e3e9af33f917ba",
+      "size": 2307
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "8ab978b54bfb0500e44a803920798c203424814c",
+      "size": 517
+    },
+    {
+      "rfilename": "data/train-00000-of-00004.parquet",
+      "blobId": "8a6f8c0f291fc667aa188f9dd01113b8ac117d6d",
+      "size": 242959929,
+      "lfs": {
+        "sha256": "f2ba56589ca6c4c1508598b8cbde1a2252e707fe27699366bc836df9b7fe871f",
+        "size": 242959929,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "data/train-00001-of-00004.parquet",
+      "blobId": "44f45d1c69cfeb5522f5892f3388eb1985904e4e",
+      "size": 244477048,
+      "lfs": {
+        "sha256": "b15a6285e7eca16639d559aa320a71c7265162ce1124d5b771db2e28e1d4757c",
+        "size": 244477048,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "data/train-00002-of-00004.parquet",
+      "blobId": "b4f6e5cd1129e61967ba329b1ce5c30922a000fe",
+      "size": 245493363,
+      "lfs": {
+        "sha256": "845ae99872aa9fbe7f382013a60bc0449b32e5b89f046b21956b63d39ff346a5",
+        "size": 245493363,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "data/train-00003-of-00004.parquet",
+      "blobId": "eea6ab8217675b8f1054d32a82e1084670e2d961",
+      "size": 246029515,
+      "lfs": {
+        "sha256": "90ff1d4642bcfa7c407b3e3f34b07c138bb3be125e63ce2fcbb5cb3cf353f220",
+        "size": 246029515,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

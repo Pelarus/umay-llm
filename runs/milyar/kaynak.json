@@ -1,0 +1,444 @@
+[
+  {
+    "repo": "beratcmn/turkish-poems-cleaned",
+    "rev": "a317d60a9192b46748c200509401e128a8c8bdbf",
+    "lic": "apache-2.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "28df5f900b358436f0267334b3e3e9af33f917ba",
+        "size": 2307
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "bdcc01d8fdc309a6a577eb8b48a856baed7067db",
+        "size": 193
+      },
+      {
+        "rfilename": "train.json",
+        "blobId": "48cbb5658042ee93c5ba7b3dc85e2e9fb35f1054",
+        "size": 6040321
+      }
+    ]
+  },
+  {
+    "repo": "aliarda/Turkish-Poems-19K",
+    "rev": "f8761bb8b8bd427bc541d1467d769f31511a28e6",
+    "lic": "cc-by-4.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "28df5f900b358436f0267334b3e3e9af33f917ba",
+        "size": 2307
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "e45adef6afb1af71179366e41bbe1b0a51e1ac5d",
+        "size": 2145
+      },
+      {
+        "rfilename": "tum_siirler.parquet",
+        "blobId": "02d69c4da9b513b8733320cc506b853f6859e947",
+        "size": 10339510,
+        "lfs": {
+          "sha256": "278955abb97646884b16684b583863babb82d54fd5b72239ed4723709b37de71",
+          "size": 10339510,
+          "pointerSize": 133
+        }
+      }
+    ]
+  },
+  {
+    "repo": "denyser/Turkish_Books",
+    "rev": "c63b7c6c470ec00abdf3eba379be35f35ab94817",
+    "lic": "apache-2.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "062d0e4a0a69e686e6779368d37a559e691c013e",
+        "size": 2569
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "154df8298fab5ecf322016157858e08cd1bccbe1",
+        "size": 28
+      },
+      {
+        "rfilename": "book_dataset_clean_no_md.txt",
+        "blobId": "88c83b099abc6a7e6490a093144ccd080825af9e",
+        "size": 3083698288,
+        "lfs": {
+          "sha256": "21c2038ecbb8d2ced1d3a8d0d8ae04ca0b773c769ccf2a864a193eb3a462fa7f",
+          "size": 3083698288,
+          "pointerSize": 135
+        }
+      }
+    ]
+  },
+  {
+    "repo": "veripazari/turkish-book-dataset",
+    "rev": "77cf13fdfe331b14e79b7978fbb52ed96dac3336",
+    "lic": "cc0-1.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "c260f8145db091111ac42d9a2bf210b437d37a44",
+        "size": 2575
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "bb1599ee8ea779d6d3a9f7d7a1269b9281b244ce",
+        "size": 907
+      },
+      {
+        "rfilename": "Turkish_Book_Dataset_Kaggle_V2.csv",
+        "blobId": "b16c1ee9e3223a381046872f7acb0fc75bbc5be8",
+        "size": 74859515,
+        "lfs": {
+          "sha256": "852461d6d1de5983da92dd220508176735980c8d31c4fabd579ebab0170d9a6f",
+          "size": 74859515,
+          "pointerSize": 133
+        }
+      }
+    ]
+  },
+  {
+    "repo": "ezfiez/turkish_novel",
+    "rev": "a6b8cd65478463f80a89f7ff117b90ce80ecbd06",
+    "lic": "cc-by-4.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "0b1e91b05e72ec17e42990b7fa340624d49dd688",
+        "size": 2551
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "d64a0c20279ee34f0b08fcfff1a6d2becc2a068f",
+        "size": 203
+      },
+      {
+        "rfilename": "data.jsonl",
+        "blobId": "52abe534c54e45e0c11fc09ad218db96f34245d0",
+        "size": 778696219,
+        "lfs": {
+          "sha256": "be3d7a009b2793ec570060ec5ce324a3b73e963bce50cf9e7e573f7516da3774",
+          "size": 778696219,
+          "pointerSize": 134
+        }
+      }
+    ]
+  },
+  {
+    "repo": "umutphp/masallar",
+    "rev": "5ae22a587d2cac723fd20b444e8c625e67e5f063",
+    "lic": "mit",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "b2fad9dec850786c29c687f4b506de18ad51771f",
+        "size": 2353
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "864982cb530b690b86962abd3b568d993692afc7",
+        "size": 262
+      },
+      {
+        "rfilename": "data.json",
+        "blobId": "c9d92df601124c74f886b4e03682d79b4a1de5da",
+        "size": 7672789,
+        "lfs": {
+          "sha256": "3ebebdeb57123a40eb9ecc2e29f99b47e5134c8626b7736a4721b28cbaf6d01a",
+          "size": 7672789,
+          "pointerSize": 132
+        }
+      }
+    ]
+  },
+  {
+    "repo": "ceyyyh/turkce_masallar_extended",
+    "rev": "c90c1757ee6a637a1d38ae9583fa52f90151e676",
+    "lic": "cc0-1.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "1ef325f1b111266a6b26e0196871bd78baa8c2f3",
+        "size": 2461
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "60e57b06e77b3c8ba30d6e273a8f7c27309d82d9",
+        "size": 213
+      },
+      {
+        "rfilename": "merged_cleaned.csv",
+        "blobId": "88664d25e37229c603c95adb30ffcccbd5cce07e",
+        "size": 8306397
+      }
+    ]
+  },
+  {
+    "repo": "malhajar/OpenOrca-tr",
+    "rev": "e15f1876b52e85b229a3fedcd2091ce1e26ca787",
+    "lic": "mit",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "28df5f900b358436f0267334b3e3e9af33f917ba",
+        "size": 2307
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "34b717e4385f9935d2957bf440386b3186535dd9",
+        "size": 2483
+      },
+      {
+        "rfilename": "data/train-00000-of-00018-78b414d81b28197c.parquet",
+        "blobId": "26a6e5c31bd5eb0af3b3f85d138cf6bb2bb8bf6e",
+        "size": 259263653,
+        "lfs": {
+          "sha256": "d8dc3b0e22ca667bc55f4ef30aea7f5119d74cb6ac51fad57afc717cb08c14e7",
+          "size": 259263653,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00001-of-00018-112262e58a5afe22.parquet",
+        "blobId": "a99e36cbe03f215fa11854de6b04bb2819e2ac29",
+        "size": 259605988,
+        "lfs": {
+          "sha256": "dd9a0009c6a2a996c41b873f21f5c6fe1074e73905861fa3285ce2ab321b4672",
+          "size": 259605988,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00002-of-00018-991f9ec29e6e83f5.parquet",
+        "blobId": "e13b18e5c65c56e1ea1c2f25118d86244464c35c",
+        "size": 269175582,
+        "lfs": {
+          "sha256": "bd60f5a98c29a116b38244aa0bfbd37840a3959f149824dd7ed6035bab64a643",
+          "size": 269175582,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00003-of-00018-3dc392644ebb30cd.parquet",
+        "blobId": "92043f5ed15e84b2ec51be082aaaa049e4936b82",
+        "size": 277538491,
+        "lfs": {
+          "sha256": "05acd1e59236b3b8ab2e0905247f77de040b136bfe6846753b8dd11b1f662729",
+          "size": 277538491,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00004-of-00018-649c314037f0c919.parquet",
+        "blobId": "411ec1d1102021c6efa35aa7964d02ab3e3da5ef",
+        "size": 265314921,
+        "lfs": {
+          "sha256": "13cb83dcaa454db9c936736bd15a422f41f01315cddc92628eaf3438523a3669",
+          "size": 265314921,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00005-of-00018-c9255051f4653ae3.parquet",
+        "blobId": "608e13e6e1b57209cc695cc5580507c45c9885b7",
+        "size": 260471024,
+        "lfs": {
+          "sha256": "638f4ff94f4255402522603e2211b41f38d243039fc67df2fa289f90fed58da9",
+          "size": 260471024,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00006-of-00018-f2b04d79e5a2e21c.parquet",
+        "blobId": "d7fc02be91f781c1d0189d3bd58e8670206229b3",
+        "size": 261293856,
+        "lfs": {
+          "sha256": "41b1acdef67863db897fa495f5eaec528f9ff7cd50c6604f28a738404ef6c1f6",
+          "size": 261293856,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00007-of-00018-b40ef16a998472c3.parquet",
+        "blobId": "914a9b78232a5045778c69a4a8117e675ec69133",
+        "size": 272231430,
+        "lfs": {
+          "sha256": "5167a6b1fb03bcf2cd942b162fd2eb23d516819ab416111b6ce104d8ff2e1df1",
+          "size": 272231430,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00008-of-00018-0f6cadec496b46e2.parquet",
+        "blobId": "bca0f74a9316db31e51edc1b5655d53ceed44673",
+        "size": 264952442,
+        "lfs": {
+          "sha256": "a7bc0ece1f33ab9b8c0856d8b55242ff1d6b378ca233c82b071cd3ea8e0e904e",
+          "size": 264952442,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00009-of-00018-c6585a4e023004ea.parquet",
+        "blobId": "5b15b62a2132da41f4a88ea1e3f4948560d30c6d",
+        "size": 266276370,
+        "lfs": {
+          "sha256": "669dfbdb1022f518e15d53128602c78d545cd61580fcd549d72fac32d63991ce",
+          "size": 266276370,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00010-of-00018-4c095335c4f3be4f.parquet",
+        "blobId": "0f3fb966c041f0df555f822defb02815d33639f9",
+        "size": 270993937,
+        "lfs": {
+          "sha256": "12882dd2111f4d76f4ae7b9f817970dce5d813199a6abe8ca793ccd2641ef479",
+          "size": 270993937,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00011-of-00018-be4d5d7fda65feec.parquet",
+        "blobId": "c07a3399a3c3e04ef10160679a4e3001c9c643cc",
+        "size": 263572122,
+        "lfs": {
+          "sha256": "3bae1649d4fd4b80f51f347c1cc859d230e0f20eb4bc09d025df61c3daee4fae",
+          "size": 263572122,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00012-of-00018-d41a8cfcf50a67b4.parquet",
+        "blobId": "364020d61dd01002a3eb4f8dab2f1e5f6539d0b3",
+        "size": 275184102,
+        "lfs": {
+          "sha256": "732ecda139e936dc8b9ad00bcf2531dd25c09a0beea4d3702975de5ad8e0a028",
+          "size": 275184102,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00013-of-00018-4ff93ad714bb7f2c.parquet",
+        "blobId": "1f0481d826b4c768b7565521722f5cb2445dbfd8",
+        "size": 259615896,
+        "lfs": {
+          "sha256": "a05021944b12f6f21c4a7ed1ba381f03f365121bb4e820526171c9b60d91823f",
+          "size": 259615896,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00014-of-00018-7d1f61e2a6fbe802.parquet",
+        "blobId": "6de79ca5891510ddb64d4b7365770b034b87c56e",
+        "size": 258787904,
+        "lfs": {
+          "sha256": "72864d59890d4145d640a5be5b48fbba2023c0207818190050483de4f2f587ca",
+          "size": 258787904,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00015-of-00018-3715ada49e77deda.parquet",
+        "blobId": "69c4c009479bf738e1b9c8985c4c0cf6608430f7",
+        "size": 268987471,
+        "lfs": {
+          "sha256": "e7f7884e82033fa2223e4c2681426db2573878ceb73f5aec7fa4febf93e447b7",
+          "size": 268987471,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00016-of-00018-94b812ebe28ea251.parquet",
+        "blobId": "76a964aac5f8b35c62d0e39df4b17da6e72c8ae8",
+        "size": 263384897,
+        "lfs": {
+          "sha256": "ca9d01f6d2e6d0b6a2b0683e0d1e144316439ded1adde34c4bb7eb6526ad6c48",
+          "size": 263384897,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00017-of-00018-b02c56546bfaa17d.parquet",
+        "blobId": "b258bfef7a9ed0f6be1dfb2e694bce7457af6bb1",
+        "size": 276266611,
+        "lfs": {
+          "sha256": "d2ab651d5ba62b8015e685cf6391ed4e6831f6c6a63511e1345ce896aa1928e0",
+          "size": 276266611,
+          "pointerSize": 134
+        }
+      }
+    ]
+  },
+  {
+    "repo": "HuggingFaceFW/fineweb-2",
+    "rev": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+    "lic": "odc-by",
+    "files": [
+      {
+        "rfilename": "data/tur_Latn/train/000_00001.parquet",
+        "blobId": "2ce2760e504000b1ed353af7999e1f71865780d9",
+        "size": 4845660827,
+        "lfs": {
+          "sha256": "de2159121140dcb99a4aa7101c14fb5e17fa74233e40378b7c608e4de189750a",
+          "size": 4845660827,
+          "pointerSize": 135
+        }
+      }
+    ]
+  },
+  {
+    "repo": "barandinho/turkish-short-stories",
+    "rev": "cf4f6c9c1b81db6049431e93f94feba3b98d2d6b",
+    "lic": null,
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "55cab133643a2a73e083373d2106533678d0edd5",
+        "size": 2419
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "4769b354e1348198d2d7ae357e16faf34fb724c1",
+        "size": 791
+      },
+      {
+        "rfilename": "data/train-00000-of-00001.parquet",
+        "blobId": "0ebbe07ae48f8c2bd8378d40c5a18f490833ad03",
+        "size": 70377,
+        "lfs": {
+          "sha256": "f22d404455fb7e956030b0cc6b989d18a720efb4a42b6e322b25001ad9b45932",
+          "size": 70377,
+          "pointerSize": 130
+        }
+      }
+    ]
+  },
+  {
+    "repo": "AbraMuhara/TurkishBookAgeDataset",
+    "rev": "469336ad8681594c466328734c5b7e973e513183",
+    "lic": "apache-2.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "55cab133643a2a73e083373d2106533678d0edd5",
+        "size": 2419
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "35ca28bc9c59472939774a44ff8078601669f26b",
+        "size": 427
+      },
+      {
+        "rfilename": "dataset.csv",
+        "blobId": "38b9d4df9051c68d121553e524e749e6842974ab",
+        "size": 30640
+      }
+    ]
+  }
+]

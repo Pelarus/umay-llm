@@ -1,0 +1,1 @@
+{"key": "chat2", "repo": "SoAp9035/everyday-conversations-tur", "revision": "f54bf0a5497ac56b4c257d81186e07110bd4dbdf", "file": "everyday-conversations.json", "counts": {"train": 2956, "val": 31, "tekrar": 11, "filtre": 2}, "tokens": {"train": 477247, "val": 5128}}

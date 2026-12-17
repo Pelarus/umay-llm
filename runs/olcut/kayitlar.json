@@ -1,0 +1,10 @@
+[
+  {"ad": "V0.1 · 10M · 1.500 adım", "yol": "assets/UMAY_01.pt", "surum": "v03", "tarih": "2026-12-13",
+   "egitim_token": 6144000, "not": "İlk başlangıç kaydı, yalnız Vikipedi"},
+  {"ad": "V0.3 · 10M · 10.000 adım", "yol": "runs/deney_10000/en_iyi.pt", "surum": "v03", "tarih": "2026-12-13",
+   "egitim_token": 40960000, "not": "Vikipedi + sohbet, 16 × 256"},
+  {"ad": "V0.4 · 10M · 18.931 adım", "yol": "runs/v04_b256/son.pt", "surum": "v03", "tarih": "2026-12-14",
+   "egitim_token": 626262016, "not": "Ek derlem, 10.000'den sonra 256 × 256"},
+  {"ad": "V0.5 · 100M · 10.937 adım", "yol": "runs/v05/kayit/en_iyi.pt", "surum": "v05", "tarih": "2026-12-14",
+   "egitim_token": 167992320, "not": "Sıfırdan, yeni 29.584 sözlük, %20 YouTube, tüm veri 1 tur"}
+]

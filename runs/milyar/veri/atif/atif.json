@@ -1,0 +1,32 @@
+[
+  {
+    "dergi": "Mühendislik Bilimleri ve Tasarım Dergisi",
+    "yil": 2025,
+    "yazar": "Harun Serhat Gerçekcioğlu",
+    "doi": "10.21923/jesd.1590064",
+    "pdf": "https://dergipark.org.tr/tr/download/article-file/4388126",
+    "lisans": "https://creativecommons.org/licenses/by/4.0/",
+    "islem": "Türkçe gövde metni seçildi, temizlendi, tokenlaştırıldı",
+    "token": 4581
+  },
+  {
+    "dergi": "Mühendislik Bilimleri ve Tasarım Dergisi",
+    "yil": 2025,
+    "yazar": "Hakan Akça, Uğur Savaş Selamoğulları",
+    "doi": "10.21923/jesd.1671756",
+    "pdf": "https://dergipark.org.tr/tr/download/article-file/4753425",
+    "lisans": "https://creativecommons.org/licenses/by/4.0/",
+    "islem": "Türkçe gövde metni seçildi, temizlendi, tokenlaştırıldı",
+    "token": 6644
+  },
+  {
+    "dergi": "Mühendislik Bilimleri ve Tasarım Dergisi",
+    "yil": 2025,
+    "yazar": "Bekir Dursun",
+    "doi": "10.21923/jesd.1753057",
+    "pdf": "https://dergipark.org.tr/tr/download/article-file/5099968",
+    "lisans": "https://creativecommons.org/licenses/by/4.0/",
+    "islem": "Türkçe gövde metni seçildi, temizlendi, tokenlaştırıldı",
+    "token": 11740
+  }
+]

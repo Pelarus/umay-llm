@@ -1,0 +1,21 @@
+UMAY 03 • Kişisel eğitim derlemi
+## 1 · Kaynaklar ve izinler
+- [Wikimedia Türkçe Vikipedi](https://huggingface.co/datasets/wikimedia/wikipedia) • 20231101.tr • CC BY-SA 3.0 / GFDL. Makale adresleri .url dosyalarında. Eski kaydın eğitim ve doğrulama adresleri atlanır.
+- [SoAp9035](https://huggingface.co/datasets/SoAp9035/everyday-conversations-tur) • günlük konuşma. [cisimcik](https://huggingface.co/datasets/cisimcik/turkish-chat-max-25k) • sohbet, yaratıcı yazı, dil düzeltme, talimat, açık uçlu soru ve planlama. [Marul-SFT-TR by Ahmet Karakuş (Marul AI)](https://huggingface.co/datasets/MarulAI/Marul-SFT-TR) • çok turlu diyaloglar. Üçünün lisansı Apache 2.0.
+- Aşağıdaki üç DergiPark makalesi ayrı tutulur.
+
+Sohbetlerde sentetik örnekler var. Yalnızca kullanıcı ve yanıt metinlerini tutuyoruz. Filtreler bazı telefon, kimlik numarası ve e-posta biçimlerini maskeler. Eksiksiz anonimlik ve Türkçe dil kontrolü sağlamaz. Birebir metin tekrarları boşluklar normalleştirildikten sonra elenir. Yakın kopyalar, olgusal hatalar ve uygunsuz içerikler kalabilir. Her kaynak için kayıtlar belge bazında yaklaşık %1 doğrulamaya ayrılır. Özel veri yükleme.
+## Kaynak seçimi ve temizleme
+[Mühendislik Bilimleri ve Tasarım Dergisi](https://dergipark.org.tr/tr/pub/jesd/page/21752) • [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). İlk indirmede üç makalenin Türkçe gövde paragrafları alınır. Sayfa üstbilgileri, tablolar ve kaynakça olabildiğince ayıklanır. PDF çıkarımı kusursuz değildir. Makale kimliği doğrulanamazsa eğitim başlamaz. Colab indirmesi engellenirse aşağıdaki PDF bağlantılarından dosyaları indirip hücrenin yükleme isteminde seç.
+ 
+- H. S. Gerçekcioğlu (2025) · [Akı tersleyen motor](https://doi.org/10.21923/jesd.1590064) · [PDF](https://dergipark.org.tr/tr/download/article-file/4388126)
+- H. Akça ve U. S. Selamoğulları (2025) · [Hibrit DA/AA dönüştürücü](https://doi.org/10.21923/jesd.1671756) · [PDF](https://dergipark.org.tr/tr/download/article-file/4753425)
+- B. Dursun (2025) · [Dağıtık üretim](https://doi.org/10.21923/jesd.1753057) · [PDF](https://dergipark.org.tr/tr/download/article-file/5099968)
+
+Orijinal Vikipedi kaynak adresleri de kayıtta korunur. Kayıtlar işlenmiş metin içerir. Paylaşmadan önce her iki kaynağın atıf ve lisans koşullarını incele.
+Wikimedia metinleri Türkçe Vikipedi katkıcılarına aittir. Her sayfanın yazarları için .url dosyasındaki adresin geçmişine bakın. 1 Kasım 2023 derlemi. Düzenlenmiş Vikipedi bölümlerini CC BY-SA 3.0 koşullarıyla kullanın. https://creativecommons.org/licenses/by-sa/3.0/
+Her kaynak ayrı dosyadır. Konuşmaları kullanıcı ve UMAY olarak biçimlendirdik. Kimlik benzeri bazı sayı dizilerini ve e-postaları maskeledik, kayıtları filtreledik, tokenlaştırdık. Sohbet kaynakları Apache 2.0 koşullarını korur. 
+https://huggingface.co/datasets/SoAp9035/everyday-conversations-tur
+https://huggingface.co/datasets/cisimcik/turkish-chat-max-25k
+Marul-SFT-TR by Ahmet Karakuş (Marul AI) https://huggingface.co/datasets/MarulAI/Marul-SFT-TR
+Her .bin dosyası little-endian uint16 token numaralarıdır. 0 belge sonudur. Önceki UMAY_01.pt içindeki tok sözlüğü gerekir. Eski model ve ilk 14.000 belge bu arşive dahil değildir. Makale ayrıntıları atif.json içinde. Ayrı kaynakların lisans ve atıf koşullarını koruyun.

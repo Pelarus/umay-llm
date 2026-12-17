@@ -1,0 +1,1 @@
+{"key": "chat4", "repo": "cisimcik/turkish-chat-max-25k", "revision": "7cf29049fd24970df3a32fb19a49eedd937128b9", "file": "data/creative_writing/train.parquet", "counts": {"filtre": 224, "train": 502, "val": 3}, "tokens": {"train": 242475, "val": 1856}}

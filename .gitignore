@@ -1,0 +1,59 @@
+# UMAY .gitignore: ağırlık, derlem ve kişisel veri Git'e girmez.
+# runs/ beyaz listeyle çalışır: yalnızca kod ve belgeler alınır.
+
+# Genel
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+*.pt
+*.bin
+*.npy
+*.npz
+*.zip
+*.parquet
+*.url.txt
+*.hash
+
+# Ağırlıklar ve derlem (tam pakette ayrıca saklanır)
+/assets/
+
+# Yerel ajan notları ve kişisel durum
+/AGENTS.md
+/BASLA.txt
+/DURUM.md
+
+# runs/: varsayılan olarak her şey dışarıda
+/runs/**
+!/runs/**/
+!/runs/**/*.py
+!/runs/**/*.md
+!/runs/**/*.ipynb
+!/runs/**/*.cmd
+!/runs/**/*.csv
+!/runs/milyar/kaynak.json
+!/runs/milyar/veri/*.json
+!/runs/milyar/veri/atif/*.json
+!/runs/milyar/veri/atif/*.jsonl
+!/runs/milyar/veri/atif/*.txt
+!/runs/milyar/veri/atif/*_LICENSE
+!/runs/milyar/veri/atif/*_NOTICE
+!/runs/milyar/veri/atif/SHA256SUMS
+!/runs/olcut/sorular.json
+!/runs/olcut/kayitlar.json
+!/runs/colab_10000/referans/sonuc.json
+
+# runs/ içinde tamamen dışarıda kalanlar (veri, ses dökümleri, kayıtlar)
+/runs/.venv/
+/runs/whisper_pipeline/
+/runs/kanallar/
+/runs/raporlar/
+/runs/olcut/yabanci_sozlukler/
+/runs/v05/youtube.py
+/runs/v05/metin/
+/runs/**/ham/
+/runs/**/aday/
+/runs/**/kayit/
+/runs/**/__pycache__/
+/runs/**/*.url.txt

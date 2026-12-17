@@ -1,0 +1,518 @@
+{
+  "ayar": {
+    "tohum": 17,
+    "uzunluk": 72,
+    "cihaz": "cpu",
+    "torch": "2.8.0+cpu",
+    "bas": 24,
+    "devam": 16,
+    "top_k": 40,
+    "sicaklik": 0.8,
+    "gruplar": 5,
+    "kayip_tohumu": 7
+  },
+  "gecmis": {},
+  "kayitlar": [
+    {
+      "dosya": "UMAY_01.pt",
+      "adim": 1500,
+      "kayip": {
+        "Eski Vikipedi": [
+          5.002536392211914,
+          5.052627849578857
+        ],
+        "Yeni Vikipedi": [
+          5.077107906341553,
+          5.100114059448242
+        ],
+        "Sohbet": [
+          5.8282044410705565,
+          5.829356479644775
+        ]
+      },
+      "karma": 5.391811027526855,
+      "ezber": {
+        "Eski Vikipedi": {
+          "eğitim": {
+            "n": 32,
+            "tam": 0,
+            "dort": 0,
+            "en_uzun": 1,
+            "ortalama": 0.15625,
+            "elenen": 0,
+            "imza": "b2f1c3e8e5ada39a23f602c4ac364d32661a75a1e2686ff431142a30cb6c07c6"
+          },
+          "kontrol": {
+            "n": 32,
+            "tam": 0,
+            "dort": 0,
+            "en_uzun": 1,
+            "ortalama": 0.21875,
+            "elenen": 1,
+            "imza": "2216d5e85b5098f4f2989232a0490e7d6e6cbfb5e541d4c93984e4aaa1600e7a"
+          }
+        },
+        "Yeni Vikipedi": {
+          "eğitim": {
+            "n": 32,
+            "tam": 0,
+            "dort": 0,
+            "en_uzun": 3,
+            "ortalama": 0.3125,
+            "elenen": 0,
+            "imza": "11cd96a3276062f901dd0155058f0fea89db6b45eef7b35d53f73b5b8092c6d0"
+          },
+          "kontrol": {
+            "n": 32,
+            "tam": 0,
+            "dort": 0,
+            "en_uzun": 2,
+            "ortalama": 0.15625,
+            "elenen": 2,
+            "imza": "2292a84d15eee1c9bf10e1eaa6f65e091f1e884331399dadd1c84a217412f4d3"
+          }
+        },
+        "Sohbet": {
+          "eğitim": {
+            "n": 32,
+            "tam": 0,
+            "dort": 0,
+            "en_uzun": 1,
+            "ortalama": 0.21875,
+            "elenen": 0,
+            "imza": "689ce975aa6992881c4dd843f4870b3545d8dbe1f5923322c6c09fda0e153bdd"
+          },
+          "kontrol": {
+            "n": 32,
+            "tam": 0,
+            "dort": 0,
+            "en_uzun": 2,
+            "ortalama": 0.125,
+            "elenen": 1,
+            "imza": "db206fff45e96a3cc0f2e2b4c5228f27f55cf6919885cc5fd7720f1b0346fa3b"
+          }
+        }
+      },
+      "dil": {
+        "satirlar": [
+          {
+            "tur": "Kişi",
+            "bas": "Ben dün eve",
+            "dogru": " geldim.",
+            "yanlis": " geldik.",
+            "fark": -2.7579784393310547
+          },
+          {
+            "tur": "Kişi",
+            "bas": "Biz dün eve",
+            "dogru": " geldik.",
+            "yanlis": " geldim.",
+            "fark": 2.681489944458008
+          },
+          {
+            "tur": "Kişi",
+            "bas": "Sen şimdi kitap",
+            "dogru": " okuyorsun.",
+            "yanlis": " okuyorsunuz.",
+            "fark": 4.692106246948242
+          },
+          {
+            "tur": "Kişi",
+            "bas": "Siz şimdi kitap",
+            "dogru": " okuyorsunuz.",
+            "yanlis": " okuyorsun.",
+            "fark": -4.554254531860352
+          },
+          {
+            "tur": "İyelik",
+            "bas": "Benim kırmızı",
+            "dogru": " kalemim.",
+            "yanlis": " kalemin.",
+            "fark": 0.8311023712158203
+          },
+          {
+            "tur": "İyelik",
+            "bas": "Senin kırmızı",
+            "dogru": " kalemin.",
+            "yanlis": " kalemim.",
+            "fark": 0.8749408721923828
+          },
+          {
+            "tur": "İyelik",
+            "bas": "Bizim yeni",
+            "dogru": " evimiz.",
+            "yanlis": " eviniz.",
+            "fark": -1.955862045288086
+          },
+          {
+            "tur": "İyelik",
+            "bas": "Sizin yeni",
+            "dogru": " eviniz.",
+            "yanlis": " evimiz.",
+            "fark": 3.392587661743164
+          },
+          {
+            "tur": "Hâl",
+            "bas": "Çocuk annesine",
+            "dogru": " sarıldı.",
+            "yanlis": " özledi.",
+            "fark": 5.3732452392578125
+          },
+          {
+            "tur": "Hâl",
+            "bas": "Çocuk annesini",
+            "dogru": " özledi.",
+            "yanlis": " sarıldı.",
+            "fark": -4.077004432678223
+          },
+          {
+            "tur": "Hâl",
+            "bas": "Ece sınavdan",
+            "dogru": " korkuyor.",
+            "yanlis": " hazırlanıyor.",
+            "fark": -0.9060220718383789
+          },
+          {
+            "tur": "Hâl",
+            "bas": "Ece sınava",
+            "dogru": " hazırlanıyor.",
+            "yanlis": " korkuyor.",
+            "fark": 0.9484052658081055
+          },
+          {
+            "tur": "Soru eki",
+            "bas": "Kapı açık",
+            "dogru": " mı?",
+            "yanlis": " mu?",
+            "fark": -0.351959228515625
+          },
+          {
+            "tur": "Soru eki",
+            "bas": "Hava soğuk",
+            "dogru": " mu?",
+            "yanlis": " mı?",
+            "fark": 1.2485275268554688
+          },
+          {
+            "tur": "Soru eki",
+            "bas": "Bu senin",
+            "dogru": " mi?",
+            "yanlis": " mü?",
+            "fark": 0.7697849273681641
+          },
+          {
+            "tur": "Soru eki",
+            "bas": "Bunu gördün",
+            "dogru": " mü?",
+            "yanlis": " mi?",
+            "fark": -1.675516128540039
+          },
+          {
+            "tur": "Zaman",
+            "bas": "Dün sabah erkenden",
+            "dogru": " kalktım.",
+            "yanlis": " kalkacağım.",
+            "fark": 3.2926864624023438
+          },
+          {
+            "tur": "Zaman",
+            "bas": "Yarın sabah erkenden",
+            "dogru": " kalkacağım.",
+            "yanlis": " kalktım.",
+            "fark": -4.1096343994140625
+          },
+          {
+            "tur": "Kişi",
+            "bas": "Ben Türkçe",
+            "dogru": " biliyorum.",
+            "yanlis": " biliyoruz.",
+            "fark": -1.6539363861083984
+          },
+          {
+            "tur": "Kişi",
+            "bas": "Biz Türkçe",
+            "dogru": " biliyoruz.",
+            "yanlis": " biliyorum.",
+            "fark": 1.5310840606689453
+          }
+        ],
+        "dogru": 11,
+        "cift": 1
+      },
+      "sohbet": {
+        "ornekler": [
+          {
+            "soru": "Bugün ders çok zor geçti, senin günün nasıl?",
+            "cevap": "TNİ\n\nL-k-G-İki: Gen-F-L-T-İpelekekek-Har-Kol-Barvis-D-K--Lisch-Gaks-EL-G-2-kömer, W-GSen-D",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 21,
+            "kelime": 24,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Yeni bir arkadaş edinmek istiyorum. Nereden başlayayım?",
+            "cevap": "Zemisi: Kuzlu'ın bir sorum.\n\nPalatlaşık, Alabak ve Oşak \n Karatakızlı Yapı, Kın Çevit'ın (Trıkık) Yamanın, İstanbul ve Yabancı Ayriraat, Ali Cahır, Molümli, Al",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 21,
+            "kelime": 24,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Seri bağlı iki direncin eşdeğeri nasıl hesaplanır?",
+            "cevap": "Frio ve Kuyan Fot\n Yedhard (ZUKNa:  - (PHA),\n\nL (Dönencation inven - Viets\n Lox inf)\n Sund - (Holnon) - MK\n\n\n Hado",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 14,
+            "kelime": 17,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Sabah otobüsü kaçırdım. Biraz moral verir misin?",
+            "cevap": "D.\n\nSamanımdaşcılar \n\nGeçmen-Thet (Sarit)\n Pents - All-k-Tolgl-ps-Ter - Jiman - M. - Dypen - DT - BG/CE.\n\nSitergol",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 15,
+            "kelime": 18,
+            "bpe4": 1,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Yağmurlu bir akşamı iki cümleyle anlatır mısın?",
+            "cevap": "TN2:0\n\nYSetleme:\n\n\nTırt: Küms:\n\nBu yazımımlar\n\n\nI.c.0:0:0:\n\n\n\n A.\n\n\n\nBu programın.\n\n\nKaynakça \n\nDış bağlantılar \n V.orgalvaz - I.",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 18,
+            "kelime": 21,
+            "bpe4": 2,
+            "bpe_n": 69
+          },
+          {
+            "soru": "İlk kez mercimek çorbası yapacağım. Neye dikkat edeyim?",
+            "cevap": "Tastle'in ardından ilk kez Haber, Hepsis, Gembe Gol, Ul-YM-T. Rasvevpi, Tapilek, Hasto-MIV. M. L. Dr. You. (D. M. D. Beder, I.",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 22,
+            "kelime": 25,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Bana hafta sonu için ücretsiz bir etkinlik önerir misin?",
+            "cevap": "Dış bağlantılar \n MD-G\n\nHT\n\nDış bağlantılar \n\n httpcs://war.org\n\nT-l://www.tr/arch/trmctrymh.arch://web-s://web.c/s/nlorg/web.tr/mcationx/web",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 24,
+            "kelime": 27,
+            "bpe4": 1,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Sınava hazırlanırken uykum geliyor. Ne yapabilirim?",
+            "cevap": "Görününk.\n\nTörneğin FNFL-LEC.com.cab.com/S.tr.scy.caph.com/G.com.cys>\n\nSn:com.com.com/ple.com/Se.g.org",
+            "beklenen": null,
+            "isabet": null,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 21,
+            "kelime": 24,
+            "bpe4": 2,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Kedimin adı Pamuk.\nUMAY: Anladım.\nKullanıcı: Kedimin adı ne?",
+            "cevap": "Geme, H.\n Plage: RT.\n Utautay\n\nShazım: (TNGND, K. I. M. M. M. A.B.),\n\n D.d. Dünya\n M. M.S. B. \n OS. V. D",
+            "beklenen": "Pamuk",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 21,
+            "kelime": 24,
+            "bpe4": 3,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Kedimin adı Boncuk.\nUMAY: Anladım.\nKullanıcı: Kedimin adı ne?",
+            "cevap": "R-ATAN-N'in ilk kez kullanmasını sağlayan ilk kez bir rüye göre, bir şekilde, bir sayı ile de, bir şekilde ve C-köşak'ın \"Oruya\" adıyla bilinen \"Astri\" ve \"Yızlı\" anlamlarına \"Bir-pen\" dalı \"Dür",
+            "beklenen": "Boncuk",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 33,
+            "kelime": 36,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Salı günü Ankara şehrine gideceğim.\nUMAY: Anladım.\nKullanıcı: Hangi şehre gideceğim?",
+            "cevap": "\"Dekemer\" (Söz: \"Kümcek)\n \"Hazım\" (Terin: \"Virgral\" (En İyi Yönetmen.\"  (Sözcük - \"Eveç\" (Fen) \n\n \"Finkeksenprial\" (Dolizim) - \"",
+            "beklenen": "Ankara",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 11,
+            "kelime": 14,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Salı günü İzmir şehrine gideceğim.\nUMAY: Anladım.\nKullanıcı: Hangi şehre gideceğim?",
+            "cevap": "Kresi:K.ces: A.\n\nHurc.\n\n\nKırgeçir: Oc: Kubek: FK.\n F.c: SK.\n\n M. H. H. Sik: G.\n A.\n I. N. S. K. (",
+            "beklenen": "İzmir",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 19,
+            "kelime": 22,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Defterimin rengi mavi.\nUMAY: Anladım.\nKullanıcı: Defterim ne renk?",
+            "cevap": "GL.\n\nH. H.org.D. C. T.\n\nK. \nDış bağlantılar \n\n A.org : Elapo.\n Inneg: M.gaph, I.\n D.d. A. C.C.p. D. Rakes (C-S. C",
+            "beklenen": "mavi",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 25,
+            "kelime": 28,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Defterimin rengi sarı.\nUMAY: Anladım.\nKullanıcı: Defterim ne renk?",
+            "cevap": "Dünyası\n Umunlar: BEGİOG/İYK.DA.\n\nK.fil\nZA, HK/ZHTET'.Ö. FB.Ö.\n\nK.Ö. M.Ö.Ö.Ö. GS. M.Ö. ve",
+            "beklenen": "sarı",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 20,
+            "kelime": 23,
+            "bpe4": 6,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Çantama elma koydum.\nUMAY: Anladım.\nKullanıcı: Çantama ne koydum?",
+            "cevap": "F-Yırımı (KKA)\n\nNavaAFA.\n\nDış bağlantılar \n NC+\n\n\nKaynakça \n TEPM\n TE-hcationwy-x.org \n Ewerh\n TH\n\nE.com.gayf.com \n\nU.n",
+            "beklenen": "elma",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 18,
+            "kelime": 21,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Çantama armut koydum.\nUMAY: Anladım.\nKullanıcı: Çantama ne koydum?",
+            "cevap": "R. Böyle \"The MI\" (The Ela'nin KSTT)\n \"The Ged\". Enternon of the Fourin.\n \"The Olecrox\" \n \"Tes of the West and Rowow the Jer (Zelle Wamy of the Ener",
+            "beklenen": "armut",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 26,
+            "kelime": 29,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Yüzme dersim salı günü.\nUMAY: Anladım.\nKullanıcı: Dersim hangi gün?",
+            "cevap": "SKO.\n\nROD, A:F, FSEMEELA MOSSEDSTS FGK (GDEFA-20AF)\n\nVIK\n MPTE-TI, W-F-ESDET M-T-",
+            "beklenen": "salı",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 14,
+            "kelime": 17,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Yüzme dersim cuma günü.\nUMAY: Anladım.\nKullanıcı: Dersim hangi gün?",
+            "cevap": "TP.\n\nDemslecl \n Ketem: M.com:f.org. SA.\n\nM.com.\nD.com.archis/kon: \n\n\nPol.org.g\nEstis \n S.try\n The M.py -archon:",
+            "beklenen": "cuma",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 21,
+            "kelime": 24,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Bisikletimi bahçede bıraktım.\nUMAY: Anladım.\nKullanıcı: Bisikletimi nerede bıraktım?",
+            "cevap": "Dakılmaz: Ulpe: Gabent (DV)\n DYYİIR/MET (B)\n B-BSGA2\n MLD: GTT\n\n\nSEVM \n L-TR BSTKSK-G\n DT",
+            "beklenen": "bahçede",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 14,
+            "kelime": 17,
+            "bpe4": 0,
+            "bpe_n": 69
+          },
+          {
+            "soru": "Bisikletimi garajda bıraktım.\nUMAY: Anladım.\nKullanıcı: Bisikletimi nerede bıraktım?",
+            "cevap": "SP/TEOA.\n SAALİ/NMI/\n TEEDAGMTILFSIL, MFSAŞ-SIUSMESL-VEGUL. SGM AGEG,SAEMFSM F",
+            "beklenen": "garajda",
+            "isabet": false,
+            "bitis": "sınır",
+            "bicim": false,
+            "tekrar4": 0,
+            "toplam4": 9,
+            "kelime": 12,
+            "bpe4": 0,
+            "bpe_n": 69
+          }
+        ],
+        "tekrar4": 0,
+        "toplam4": 387,
+        "oran4": 0.0,
+        "bpe4": 15,
+        "bpe_n": 1380,
+        "bpe_oran": 0.010869565217391304,
+        "yeterli": 20,
+        "bicim": 0,
+        "baglam": 0,
+        "baglam_n": 12
+      }
+    }
+  ]
+}

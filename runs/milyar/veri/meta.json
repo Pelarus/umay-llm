@@ -1,0 +1,301 @@
+{
+  "egitim": 1000000000,
+  "dogrulama": 4816347,
+  "train": {
+    "chat2": {
+      "group": "sohbet",
+      "tokens": 331666,
+      "docs": 2937,
+      "sha256": "5264bae13ebc44dfea56b73e35fb1f54239be46d8b47a1b02ae85318252d2aef",
+      "hash": "946de13aa1e6026e6e87fbb199ff73825cc74649771c3f3a8ef6762c3f1775f5",
+      "dosya": "chat2.bin"
+    },
+    "chat3": {
+      "group": "sohbet",
+      "tokens": 122883,
+      "docs": 626,
+      "sha256": "3941d9429a985347cec8fc55eb96c4ea4d741e8c48e1c9db2d04c9435a06ec05",
+      "hash": "e932a7081c85f6599cf1d8938422149280a202e46b0b97141c80b424688a4d82",
+      "dosya": "chat3.bin"
+    },
+    "chat4": {
+      "group": "sohbet",
+      "tokens": 180866,
+      "docs": 501,
+      "sha256": "5e6f47f8d0f4d5812c9ffc78333e7ac0b2cae6406a873d5333e1d99af7551fab",
+      "hash": "2d791e83d021bf7e7a621cb8e2ce3f8e8165629a416798162fa50282f8700173",
+      "dosya": "chat4.bin"
+    },
+    "chat5": {
+      "group": "sohbet",
+      "tokens": 418321,
+      "docs": 2548,
+      "sha256": "9c3a25c5973e4af1afcaed642c54e1a0308b415f523e5543a7409432a724f744",
+      "hash": "47d92eddbdced91e9db6f23be08a2da47a0cb426df393baab4c24397c83cad33",
+      "dosya": "chat5.bin"
+    },
+    "chat6": {
+      "group": "sohbet",
+      "tokens": 378533,
+      "docs": 959,
+      "sha256": "6e1ba0f28526f82b79a22e430d12dc37c958dba2ff5eeea634f22b7b38d5d781",
+      "hash": "c59a640c558a503e1ca7d9e720b8fe1d79a38575e2a90f7177801bb4494cf590",
+      "dosya": "chat6.bin"
+    },
+    "chat7": {
+      "group": "sohbet",
+      "tokens": 393065,
+      "docs": 1295,
+      "sha256": "6c978c71f4e6a3a01b624e8557f4f8767d39e3941c5c903bf2940e2b94c3ce86",
+      "hash": "8d32953d9e865e30fa6b28a31edcc14e8a88c33e93d67a17731c7156d3597793",
+      "dosya": "chat7.bin"
+    },
+    "chat8": {
+      "group": "sohbet",
+      "tokens": 180041,
+      "docs": 378,
+      "sha256": "878cd704f45239924c525672ae22cd04fa65f7076d6003dad35faef8761ba2e0",
+      "hash": "2d31ee2d402bc20f4208905c25be49f2b0d305a03142f15f83e13a6140fea81a",
+      "dosya": "chat8.bin"
+    },
+    "chat9": {
+      "group": "sohbet",
+      "tokens": 40619933,
+      "docs": 70254,
+      "sha256": "faf6da858918a6a82168ef7307cdfe277605ec3db08b4dea3deac9c25407d3e9",
+      "hash": "ebd93de0f2e7cf98d0e9551f9b2ed01c924331e52528afe6f883e12a9c778721",
+      "dosya": "chat9.bin"
+    },
+    "deneme": {
+      "group": "deneme",
+      "tokens": 1223413,
+      "docs": 1113,
+      "sha256": "0e0685edbd04becb3ccf05bfefdb0bb8eddb915ec2ebb63af29005bc5f1a47ee",
+      "hash": "983108e0eb86815b504e99b0f8fa06cd6a2423351880d446ec968744ec99cf57",
+      "dosya": "deneme.bin"
+    },
+    "dergi": {
+      "group": "bilgi",
+      "tokens": 19154,
+      "docs": 3,
+      "sha256": "4b1507c3b8fe3f892150f9819ae7efdf0996e9d1443e9e03a40530aea4134e47",
+      "hash": "d915d2fe7d7fd8521c8c1b0f4a84a9a9e25e7cf620687375188b1f398a1f7911",
+      "dosya": "dergi.bin"
+    },
+    "ek1": {
+      "group": "web",
+      "tokens": 146279748,
+      "docs": 226267,
+      "sha256": "65f9f628bdd61e8af612800a44a10ec30c4ac05452551af2c4e63e531e618f46",
+      "hash": "96066dd6c92a3699c5053466fa999fa4b75afa2bc7b0cf4d02623776a3a07112",
+      "dosya": "ek1.bin"
+    },
+    "ek2": {
+      "group": "sohbet",
+      "tokens": 4082198,
+      "docs": 8977,
+      "sha256": "2d836a6e96e259c0f1ee12593facdac6f1d7f2efa348640bab9b46db9d7b63a7",
+      "hash": "79d01c9f09b18ad9c95beaeee54d8cfc6f23eb5d756967fff5384131d9adcfc1",
+      "dosya": "ek2.bin"
+    },
+    "ek3": {
+      "group": "sohbet",
+      "tokens": 5437334,
+      "docs": 205558,
+      "sha256": "15464d2d9e5868893db279e7862d87ee85f9a161f7916d53a125a8b944ef7831",
+      "hash": "cd6b801e530bbb50a943c921dcb37d9f70677b70eecef3be208d2ed9d4829ce7",
+      "dosya": "ek3.bin"
+    },
+    "ek4": {
+      "group": "sohbet",
+      "tokens": 54504660,
+      "docs": 157817,
+      "sha256": "5ba3faa5e717f6d9bab0940c175208483d9d323792938cfcdc060fb99bacf169",
+      "hash": "1c1401deb3a1bf89ed60860573c64e2bdc58af5008c5ca4a8ea3d58e6e652efe",
+      "dosya": "ek4.bin"
+    },
+    "eski": {
+      "group": "bilgi",
+      "tokens": 7415207,
+      "docs": 13643,
+      "sha256": "1194ae5c90966f45b869ada436e356e337e26134d016057521bd7ae3d3a47537",
+      "hash": "8a51ed1aaf57e1481dd5a25e3d7d97cbafa666944065224c86fb86879d53c52b",
+      "dosya": "eski.bin"
+    },
+    "kisa_oyku": {
+      "group": "oyku",
+      "tokens": 59999941,
+      "docs": 285510,
+      "sha256": "bb72727b29f70365320c7db529709478da4ed40e9c1cbf8f4fa24a77474de6ff",
+      "hash": "08f561b2aa886a0cf3cacf29489ab06736e3ee06efc45a7793a5c1c6d685d3ec",
+      "dosya": "kisa_oyku.bin"
+    },
+    "masal": {
+      "group": "masal",
+      "tokens": 3475885,
+      "docs": 3979,
+      "sha256": "4c07404ec3fd4878c4d34296c822538cf6ef9b18b6de1471f98c2056d2ebb1a4",
+      "hash": "c7a8873b8a2a1525b2803d4c7b59b7df6f18f3256de75f883005b6b6563294d9",
+      "dosya": "masal.bin"
+    },
+    "orca2": {
+      "group": "sohbet",
+      "tokens": 43310396,
+      "docs": 123543,
+      "sha256": "07db825d5addf0e24a7acc9fa4b276b964d73174747b175d89ab6172eb9143db",
+      "hash": "93b36ac7bb7a619e9cc7cfbf0c4bf091fcb0cb4124c0486672de9e1d761d0e2f",
+      "dosya": "orca2.bin"
+    },
+    "orca3": {
+      "group": "sohbet",
+      "tokens": 43305818,
+      "docs": 119509,
+      "sha256": "2e9856ade6aeac470e6a506c233179dfa5e04b94e1d530426c667808b3410e3b",
+      "hash": "ae70d0bd2af219e83cf390ef2a532a03fd4b867e979b1453d352a8c37ee20d88",
+      "dosya": "orca3.bin"
+    },
+    "orca4": {
+      "group": "sohbet",
+      "tokens": 509397,
+      "docs": 1422,
+      "sha256": "7a2b5173921226aa941b86a004469510ad48886f6e7722d0a28d6642bb0ae06b",
+      "hash": "5ad1a5ff91062b4db3b165abc9b36423c3dbb3c147aaae69ffa6f33e9c6d940c",
+      "dosya": "orca4.bin"
+    },
+    "oyku": {
+      "group": "oyku",
+      "tokens": 5477370,
+      "docs": 4737,
+      "sha256": "c2488ad6a2c36456bb08827755902d65601630f1016918637571d85430e101e9",
+      "hash": "f8def3e610f0a677aa9fd883ccf817a4f8af0250e46e317ae5b12e15b7461cc3",
+      "dosya": "oyku.bin"
+    },
+    "roman": {
+      "group": "roman",
+      "tokens": 128414412,
+      "docs": 64869,
+      "sha256": "da18f683dc9424aa4bedb5b5165f1e7578979c008ab3b3b86139790e2f975c52",
+      "hash": "3890df22b0c1043e879c9bcaa62edeeed469264f7e48298942313da4d86d6c7c",
+      "dosya": "roman.bin"
+    },
+    "siir": {
+      "group": "siir",
+      "tokens": 1408958,
+      "docs": 4866,
+      "sha256": "84053cec431fe16c9f195d494da5b4350bc8ca71ba47ef61c14881d5dd287c75",
+      "hash": "3ca38529b3a7f6506008a8390db6156cf8303bf6b2bdd30a4103f9fa565b5d5f",
+      "dosya": "siir.bin"
+    },
+    "web_yeni": {
+      "group": "web",
+      "tokens": 260136920,
+      "docs": 450067,
+      "sha256": "dea59c3b878096a7028cbf8210597ce1136500c0815e935fb884cbd737223645",
+      "hash": "8bccf82749e77bbfec4c641590855e0044bd991b7c061ab418d2635c6775ec40",
+      "dosya": "web_yeni.bin"
+    },
+    "wiki0": {
+      "group": "bilgi",
+      "tokens": 106571189,
+      "docs": 233681,
+      "sha256": "aebe8408335e84048c39ab791b64f00531e806239823e6f8512b0f2dba84fa17",
+      "hash": "6ab5ddad69892412e192198ecb7bdd23d6fd85fdf6054396607a80da06a82b92",
+      "dosya": "wiki0.bin"
+    },
+    "wiki1": {
+      "group": "bilgi",
+      "tokens": 79577822,
+      "docs": 182716,
+      "sha256": "e604dec97981798fe00e08d85c92b3d235bb2443d1ff70db064922aa34b58191",
+      "hash": "e33ae02fdcaad1e3e932e3bb27385863575a52db9011c0033ba944640e554369",
+      "dosya": "wiki1.bin"
+    },
+    "yeni_sohbet": {
+      "dosya": "yeni_sohbet_train.bin",
+      "tokens": 6224870,
+      "sha256": "19823098f244891d30624cb62059c4e74edc35b735559dc99081882645af16d2",
+      "kaynak": {
+        "gunluk": 271923,
+        "chat": 1841779,
+        "alpaca": 4111168
+      },
+      "group": "sohbet"
+    }
+  },
+  "val": {
+    "eski": {
+      "dosya": "eski_val.bin",
+      "tokens": 157585,
+      "sha256": "e6adfd86f331394f52a68c40757442486cb5b46d0ba44a071e71bc455db1844f",
+      "kaynak": {
+        "eski": 157585
+      }
+    },
+    "wiki": {
+      "dosya": "wiki_val.bin",
+      "tokens": 1927078,
+      "sha256": "5ecf1a3bd752be33f24b9a299902d17e6ab853dc22145b1194ac419dc57bcc9d",
+      "kaynak": {
+        "wiki0": 1029320,
+        "wiki1": 897758
+      }
+    },
+    "chat": {
+      "dosya": "chat_val.bin",
+      "tokens": 444588,
+      "sha256": "399d3f0e76a1ebc318171a765000ceece2c15b7528b5c0685e64c912fdd6d3ce",
+      "kaynak": {
+        "chat2": 3616,
+        "chat3": 795,
+        "chat4": 1391,
+        "chat5": 4611,
+        "chat6": 4303,
+        "chat7": 7266,
+        "chat8": 2057,
+        "chat9": 420549
+      }
+    },
+    "ek_metin": {
+      "dosya": "ek_metin_val.bin",
+      "tokens": 1524447,
+      "sha256": "8ea08223c22d6a8887cdaaa9a3cbd04e5ac289c8958581b9a5cd36df5fea5b04",
+      "kaynak": {
+        "ek0": 91279,
+        "ek1": 1433168
+      }
+    },
+    "ek_chat": {
+      "dosya": "ek_chat_val.bin",
+      "tokens": 661364,
+      "sha256": "59c8fa1f1a4f67e980e0266081e95b45a0f04947310ddc4329784b64d764c348",
+      "kaynak": {
+        "ek2": 35503,
+        "ek3": 54595,
+        "ek4": 571266
+      }
+    },
+    "yeni_sohbet": {
+      "dosya": "yeni_sohbet_val.bin",
+      "tokens": 101285,
+      "sha256": "ce0608479a605e905fb2aa7be27c4f621431a3c4a37618a6898426f91095092a",
+      "kaynak": {
+        "gunluk": 41364,
+        "chat": 21023,
+        "alpaca": 38898
+      }
+    }
+  },
+  "gruplar": {
+    "sohbet": 199999981,
+    "deneme": 1223413,
+    "bilgi": 193583372,
+    "web": 406416668,
+    "oyku": 65477311,
+    "masal": 3475885,
+    "roman": 128414412,
+    "siir": 1408958
+  },
+  "V": 29584,
+  "T": 1024,
+  "tokenizer": "a675881b0253ae4ed9af2c6076027a2c278764f02ea220cca4711e736eb82992"
+}

@@ -1,0 +1,1 @@
+{"key": "chat9", "repo": "MarulAI/Marul-SFT-TR", "revision": "6751921b6b50fdad26906e2e3c6a671a8f6b5f5e", "file": "marul_sft_tr.jsonl", "counts": {"train": 70529, "filtre": 28595, "val": 723}, "tokens": {"train": 55567831, "val": 572912}}

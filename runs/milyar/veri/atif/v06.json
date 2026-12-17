@@ -1,0 +1,163 @@
+{
+  "surum": 6,
+  "V": 29584,
+  "T": 1024,
+  "tokenizer": "a675881b0253ae4ed9af2c6076027a2c278764f02ea220cca4711e736eb82992",
+  "kaynaklar": {
+    "chat": [
+      "serhatkagans/turkish-chat-sft-v4",
+      "52a33d3f8b720630d76294de8001db107b304bdf",
+      [
+        "data/train-00000-of-00001.parquet"
+      ]
+    ],
+    "alpaca": [
+      "TFLai/Turkish-Alpaca",
+      "90f95895618a12d28ba99e9bff0c211920d488ec",
+      [
+        "data.json"
+      ]
+    ],
+    "gunluk": [
+      "3nesdeniz/turkish-daily-dialogues-5k",
+      "ed5f958a1e0d115c74f74e5cdde692ec80e594c0",
+      [
+        "data/train.jsonl",
+        "data/validation.jsonl"
+      ]
+    ]
+  },
+  "ham_sha256": {
+    "train.jsonl": "4e11cb6e311b355235a8b3174ecc3c6569d48e32f487bb199853035b7389047f",
+    "validation.jsonl": "3fbab155a66359f9bb32278cd0e638d5bea37a274ed06a1c24a4220c7bba5962",
+    "data.json": "f1aed098ae68849a66075220c7aae09971e0193371937c0f35433b2afd9d2f64",
+    "train-00000-of-00001.parquet": "87930b3eb384fff16980d8efabe62b7da6630c917d4d68ba68a134af3b1abdfa"
+  },
+  "sayim": {
+    "chat": {
+      "tekrar_veya_soru_cakismasi": 8854,
+      "train": 5721,
+      "filtre": 2448,
+      "val": 59
+    },
+    "alpaca": {
+      "train": 50760,
+      "val": 471,
+      "filtre": 682,
+      "tekrar_veya_soru_cakismasi": 1
+    },
+    "gunluk": {
+      "val": 525,
+      "train": 3469,
+      "tekrar_veya_soru_cakismasi": 481
+    }
+  },
+  "train": {
+    "metin": {
+      "dosya": "metin_train.bin",
+      "tokens": 100792320,
+      "sha256": "aaa759cbdb61a07bb5eb8d494c02a29ab784c1cc1f9caa82d9c81421d97ac53e",
+      "kaynak": {
+        "dergi": 19154,
+        "eski": 2099840,
+        "wiki0": 28557824,
+        "wiki1": 23079086,
+        "ek0": 3359744,
+        "ek1": 43676672
+      }
+    },
+    "sohbet": {
+      "dosya": "sohbet_train.bin",
+      "tokens": 33597440,
+      "sha256": "aebe4093953ef6d5b2ca18b820b91409d309ae52285e891f4b654ac153383949",
+      "kaynak": {
+        "chat2": 333853,
+        "chat3": 123184,
+        "chat4": 181285,
+        "chat5": 418743,
+        "chat6": 379743,
+        "chat7": 393511,
+        "chat8": 182237,
+        "chat9": 19825780,
+        "ek2": 2687795,
+        "ek3": 3359744,
+        "ek4": 5711565
+      }
+    },
+    "yeni_sohbet": {
+      "dosya": "yeni_sohbet_train.bin",
+      "tokens": 6224870,
+      "sha256": "19823098f244891d30624cb62059c4e74edc35b735559dc99081882645af16d2",
+      "kaynak": {
+        "gunluk": 271923,
+        "chat": 1841779,
+        "alpaca": 4111168
+      }
+    }
+  },
+  "egitim": 140614630,
+  "val": {
+    "eski": {
+      "dosya": "eski_val.bin",
+      "tokens": 157585,
+      "sha256": "e6adfd86f331394f52a68c40757442486cb5b46d0ba44a071e71bc455db1844f",
+      "kaynak": {
+        "eski": 157585
+      }
+    },
+    "wiki": {
+      "dosya": "wiki_val.bin",
+      "tokens": 1927078,
+      "sha256": "5ecf1a3bd752be33f24b9a299902d17e6ab853dc22145b1194ac419dc57bcc9d",
+      "kaynak": {
+        "wiki0": 1029320,
+        "wiki1": 897758
+      }
+    },
+    "chat": {
+      "dosya": "chat_val.bin",
+      "tokens": 444588,
+      "sha256": "399d3f0e76a1ebc318171a765000ceece2c15b7528b5c0685e64c912fdd6d3ce",
+      "kaynak": {
+        "chat2": 3616,
+        "chat3": 795,
+        "chat4": 1391,
+        "chat5": 4611,
+        "chat6": 4303,
+        "chat7": 7266,
+        "chat8": 2057,
+        "chat9": 420549
+      }
+    },
+    "ek_metin": {
+      "dosya": "ek_metin_val.bin",
+      "tokens": 1524447,
+      "sha256": "8ea08223c22d6a8887cdaaa9a3cbd04e5ac289c8958581b9a5cd36df5fea5b04",
+      "kaynak": {
+        "ek0": 91279,
+        "ek1": 1433168
+      }
+    },
+    "ek_chat": {
+      "dosya": "ek_chat_val.bin",
+      "tokens": 661364,
+      "sha256": "59c8fa1f1a4f67e980e0266081e95b45a0f04947310ddc4329784b64d764c348",
+      "kaynak": {
+        "ek2": 35503,
+        "ek3": 54595,
+        "ek4": 571266
+      }
+    },
+    "yeni_sohbet": {
+      "dosya": "yeni_sohbet_val.bin",
+      "tokens": 101285,
+      "sha256": "ce0608479a605e905fb2aa7be27c4f621431a3c4a37618a6898426f91095092a",
+      "kaynak": {
+        "gunluk": 41364,
+        "chat": 21023,
+        "alpaca": 38898
+      }
+    }
+  },
+  "dogrulama": 4816347
+}

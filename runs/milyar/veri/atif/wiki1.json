@@ -1,0 +1,1 @@
+{"key": "wiki1", "repo": "wikimedia/wikipedia", "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa", "file": "20231101.tr/train-00001-of-00002.parquet", "counts": {"train": 184616, "filtre": 81009, "val": 1831, "tekrar": 38}, "tokens": {"train": 101382399, "val": 1123681}}
